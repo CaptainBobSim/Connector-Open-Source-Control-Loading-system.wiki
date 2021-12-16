@@ -1,7 +1,7 @@
 Things to replicate:
-* Centring forces based on surface deflection and airspeed
-* Angle of attack stability
-* Engine RPM (vibrations)
+* Centring forces based on surface deflection and airspeed (7)
+* Angle of attack stability (10)
+* Engine RPM (vibrations) (
 * Prop wash effect (elevator weight)
 * Runway vibrations and touchdown effect
 * Stall Rumble
@@ -23,3 +23,12 @@ Sim Data Needed:
 
 Advanced (Not part of MVP)
 * Landing Gear Position (Small Yoke vibrations to simulate turbulence off of wheels)
+
+
+Things you adjust:
+* Friction
+* Motor Specs
+* Master Amount Motor (how much of this do you want it to be force effected?)
+* Yoke Rotation Degrees
+* Yoke Pitch Amount
+* Calibration
