@@ -1,3 +1,6 @@
+Minimum Viable Product (on release)
+Simple spring effect - The farther you de-center, more torque is produced..
+
 Things to replicate:
 * Centring forces based on surface deflection and airspeed (7)
 * Angle of attack stability (10)
