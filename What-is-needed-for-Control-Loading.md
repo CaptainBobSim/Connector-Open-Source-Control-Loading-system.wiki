@@ -38,6 +38,9 @@ Things you adjust:
 
 
 Constant Force: Single Direction, constant
+
 Ramp Force: Increasing/Decreasing in magnitude
+
 Periodic Effect: Wave Pattern
+
 Conditional Force: Pushes joystick back to center
