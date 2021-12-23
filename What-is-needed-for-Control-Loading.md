@@ -44,3 +44,27 @@ Ramp Force: Increasing/Decreasing in magnitude
 Periodic Effect: Wave Pattern
 
 Conditional Force: Pushes joystick back to center
+
+
+
+
+Features:
+E-Stop
+Low/High Torque Mode (safe mode)
+Enable/Disable mode
+Position readout with UI
+Set the Center
+Profiles export/import for different aircraft
+Bump Stops
+Soft Stops
+Overall strength shown in newton meters
+Spring force
+Motor Specs: RPM, Torque
+Damper
+Spring
+Friction
+Gain
+Inertia (Make it want to keep spinning)
+Jerk limit (make sure it doesn't make any sudden moves)
+Undo :)
+Duplicate Profiles.
