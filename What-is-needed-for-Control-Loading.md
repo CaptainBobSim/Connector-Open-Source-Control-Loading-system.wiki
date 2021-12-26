@@ -68,3 +68,7 @@ Inertia (Make it want to keep spinning)
 Jerk limit (make sure it doesn't make any sudden moves)
 Undo :)
 Duplicate Profiles.
+
+
+Eventually-
+Compatible with: X-Plane, FS2020, DCS, Prepar3d
