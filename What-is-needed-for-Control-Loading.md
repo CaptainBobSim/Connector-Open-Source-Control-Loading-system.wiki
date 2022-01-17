@@ -2,12 +2,13 @@ Minimum Viable Product (on release)
 Simple spring effect - The farther you de-center, more torque is produced..
 
 Things to replicate:
-* Centring forces based on surface deflection and airspeed (7)
+* Centring forces based on surface deflection and airspeed (7) [(A:AILERON AVERAGE DEFLECTION,Radians)], [(A:ELEVATOR DEFLECTION,Radians)], [(A:RUDDER DEFLECTION,Radians)], [(A:AIRSPEED SELECT INDICATED OR TRUE,Knots)]
 * Angle of attack stability (10)
 * Engine RPM (vibrations) (
 * Prop wash effect (elevator weight)
 * Runway vibrations and touchdown effect
 * Stall Rumble
+* Stick Shaker?
 * Independent trim system
 * Dumping/Friction
 * Wind Direction and velocity
