@@ -1,7 +1,11 @@
-Minimum Viable Product (on release)
-Simple spring effect - The farther you de-center, more torque is produced..
+**Minimum Viable Product (on release):**
+_Simple spring effect - The farther you de-center, the more torque is produced..._
+* Pot Calibration
+* Null Zone
+* Gain
 
-Things to replicate:
+Things to replicate later:
+* Linear vs log. vs parabolic
 * Centring forces based on surface deflection and airspeed (7) [(A:AILERON AVERAGE DEFLECTION,Radians)], [(A:ELEVATOR DEFLECTION,Radians)], [(A:RUDDER DEFLECTION,Radians)], [(A:AIRSPEED SELECT INDICATED OR TRUE,Knots)]
 * Angle of attack stability (10)
 * Engine RPM (vibrations) (
